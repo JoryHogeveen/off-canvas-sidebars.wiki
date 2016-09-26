@@ -14,4 +14,4 @@ Example: `the_ocs_off_canvas_sidebar();`
 Example: `the_ocs_off_canvas_sidebar( 'left' );`
 
 3. If you pass an array of strings it will echo each off-canvas sidebar that matches with one of the passed strings.  
-Example: `php the_ocs_off_canvas_sidebar( array( 'left', 'right', 'top' ) );`
+Example: `the_ocs_off_canvas_sidebar( array( 'left', 'right', 'top' ) );`
