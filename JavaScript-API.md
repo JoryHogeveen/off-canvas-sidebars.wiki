@@ -100,7 +100,7 @@ function ocsAfterInitHook() {
 			e.preventDefault();
 
 			// Prevent touch+swipe
-			if ( true === ocsOffCanvasSidebars.touchmove ) {
+			if ( true === ocsOffCanvasSidebars._touchmove ) {
 				return;
 			}
 			// Toggle the slidebar with respect for the disable_over setting
