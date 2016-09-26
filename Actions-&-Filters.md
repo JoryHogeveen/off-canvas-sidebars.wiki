@@ -9,7 +9,7 @@ Both have only one parameter (string).
 `ocs_custom_content_sidebar_before` & `ocs_custom_content_sidebar_after`
 Add content before or after an off canvas sidebar
 
-**@since** 0.3
-**@see** OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
-**@param**  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
-**@param**  array   $sidebar_data  The sidebar settings
+* **@since** 0.3
+* **@see** OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
+* **@param**  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
+* **@param**  array   $sidebar_data  The sidebar settings
