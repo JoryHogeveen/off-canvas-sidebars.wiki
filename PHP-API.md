@@ -1,3 +1,9 @@
+* [Functions](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API#functions)
+* [Filters](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Actions-&-Filters#filters)
+* [Actions](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Actions-&-Filters#actions)
+
+## Functions
+
 `the_ocs_off_canvas_sidebar();`
 
 ```
