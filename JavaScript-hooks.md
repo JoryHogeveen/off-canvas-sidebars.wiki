@@ -1,0 +1,65 @@
+Global Off-Canvas Sidebars object: `ocsOffCanvasSidebars`
+
+***
+
+`ocsBeforeInitHook();` & `ocsAfterInitHook();`  
+Function call before and/or after initializing
+
+**Example 1:**  
+```js
+function ocsBeforeInitHook() {
+	/**
+	 * Change the site_close setting
+	 * This will close the sidebar when clicking on the main website
+	 * (This is true by default)
+	 */
+	ocsOffCanvasSidebars.site_close = true;
+
+	/**
+	 * Change the disable_over setting
+	 * This will disable the off-canvas sidebars when the window width is above 1000 pixels
+	 */
+	ocsOffCanvasSidebars.disable_over = 1000;
+
+	/**
+	 * Change the hide_control_classes setting
+	 * This will hide the off-canvas sidebars control classes when the window width is above pixels set in disable_over
+	 */
+	ocsOffCanvasSidebars.hide_control_classes = true;
+
+	/**
+	 * Change the scroll_lock setting
+	 * This will disable scrolling in the main website when a off-canvas sidebar is active
+	 */
+	ocsOffCanvasSidebars.scroll_lock = true;
+}
+```
+
+**Example 2:**  
+```js
+function ocsAfterInitHook() {
+	/**
+	 * Change the whole setup to be as your own liking
+	 * The setupTriggers function is called by default
+	 * This is a fragment of code from the default frontend JS of the plugin
+	 */
+	ocsOffCanvasSidebars.setupTriggers = function() {
+		var controller = ocsOffCanvasSidebars.slidebarsController;
+
+		$( document ).on( 'touchend click', '.ocs-toggle-' + id, function( e ) {
+			// Stop default action and bubbling
+			e.stopPropagation();
+			e.preventDefault();
+
+			// Prevent touch+swipe
+			if ( true === ocsOffCanvasSidebars.touchmove ) {
+				return;
+			}
+			// Toggle the slidebar with respect for the disable_over setting
+			if ( ocsOffCanvasSidebars._checkDisableOver( 'ocs-' + id ) ) {
+				controller.toggle( 'ocs-' + id );
+			}
+		} );
+	};
+}
+```
