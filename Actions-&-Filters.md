@@ -46,6 +46,8 @@ Add content after other content in the site container
 `ocs_container_after`  
 Add content after the site container
 
+***
+
 `ocs_custom_content_sidebar_before` & `ocs_custom_content_sidebar_after`  
 Add content before or after an off canvas sidebar
 
