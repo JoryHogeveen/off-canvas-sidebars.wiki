@@ -1,6 +1,6 @@
 Global Off-Canvas Sidebars object: `ocsOffCanvasSidebars`
 
-Methods:
+## Methods:
 
 `setupTriggers` (overwritable)  
 Setup all default triggers (default functionality from the plugin)
