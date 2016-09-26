@@ -1,4 +1,4 @@
-* [Functions](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API#functions)
+* [Functions (API)](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API#functions)
 * [Filters](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Actions-&-Filters#filters)
 * [Actions](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Actions-&-Filters#actions)
 
