@@ -1,5 +1,34 @@
 Global Off-Canvas Sidebars object: `ocsOffCanvasSidebars`
 
+## Properties
+
+`site_close` (boolean)  
+This will close the sidebar when clicking on the main website (`true` by default)
+
+`disable_over` (numeric / pixels)  
+This will disable the off-canvas sidebars when the window width is above the set pixels
+
+`hide_control_classes` (boolean)  
+This will hide the off-canvas sidebars control elements by their classes when the window width is above the value set in `disable_over`
+
+`scroll_lock` (boolean)  
+This will disable scrolling in the main website when a off-canvas sidebar is active
+
+`sidebars` (array)  
+The off-canvas sidebars and their settings
+
+`slidebarsController` (object)  
+The Slidebars instance
+
+`useAttributeSettings`  (boolean)  
+This will use the attributes as settings instead of this objects settings
+
+`_touchmove` (boolean)  
+Used to prevent an actual swipe event to behave like a click. (bug in some browsers)  
+If set to `true` the user is swiping
+
+***
+
 ## Methods:
 
 `setupTriggers` (overwritable)  
