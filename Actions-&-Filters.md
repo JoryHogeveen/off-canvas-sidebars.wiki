@@ -34,6 +34,18 @@ Please note that the ID will be overwritten!
 
 ## Actions
 
+`ocs_container_before`  
+Add content before the site container
+
+`ocs_container_inner_before`  
+Add content before other content in the site container
+
+`ocs_container_inner_after`  
+Add content after other content in the site container
+
+`ocs_container_after`  
+Add content after the site container
+
 `ocs_custom_content_sidebar_before` & `ocs_custom_content_sidebar_after`  
 Add content before or after an off canvas sidebar
 
