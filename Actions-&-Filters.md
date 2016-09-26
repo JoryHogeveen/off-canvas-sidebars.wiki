@@ -1,3 +1,6 @@
+* [Filters](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Actions-&-Filters#filters)
+* [Actions](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Actions-&-Filters#actions)
+
 ## Filters
 
 `ocs_website_before_hook` & `ocs_website_after_hook`  
