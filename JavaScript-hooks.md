@@ -3,7 +3,8 @@ Global Off-Canvas Sidebars object: `ocsOffCanvasSidebars`
 ***
 
 `ocsBeforeInitHook();` & `ocsAfterInitHook();`  
-Function call before and/or after initializing
+Function call before and/or after initializing.  
+These functions will be called automatically when they are defined as functions in your scripts
 
 **Example 1:**  
 ```js
@@ -23,7 +24,8 @@ function ocsBeforeInitHook() {
 
 	/**
 	 * Change the hide_control_classes setting
-	 * This will hide the off-canvas sidebars control classes when the window width is above pixels set in disable_over
+	 * This will hide the off-canvas sidebars control classes when the window width is 
+	 * above pixels set in disable_over
 	 */
 	ocsOffCanvasSidebars.hide_control_classes = true;
 
