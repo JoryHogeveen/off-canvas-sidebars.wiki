@@ -1,0 +1,12 @@
+`the_ocs_off_canvas_sidebar( $sidebars = false );`
+
+```
+@since  0.3
+@param  string|array|bool  $sidebars  (Optional) The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
+```
+
+This will echo the sidebar with all content and necessary attributes. Though the plugin frontend feature does this normally (enabled by default), you can also do this yourself.
+
+* If you pass no variables it will echo all available off-canvas sidebars.  
+* If you pass a string, it will look for the off-canvas sidebar with the same ID and echo that sidebar.  
+* If you pass an array of strings it will echo each off-canvas sidebar that matches with one of the passed strings.
