@@ -4,14 +4,15 @@
 Change the before and after hooks with filters. This will disable the option on the settings page.
 Both have only one parameter (string).
 
-## Actions
+***
 
-`ocs_custom_content_sidebar_before` & `ocs_custom_content_sidebar_after`  
-Add content before or after an off canvas sidebar
+`ocs_sidebar_classes`
+Filter the classes for a sidebar
 
 ```
 @since  0.3
 @see    OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
+@param  array   $classes       Classes
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
 ```
@@ -31,10 +32,22 @@ Please note that the ID will be overwritten!
 @param  array   $sidebar_data  The sidebar settings
 ```
 
+## Actions
+
+`ocs_custom_content_sidebar_before` & `ocs_custom_content_sidebar_after`  
+Add content before or after an off canvas sidebar
+
+```
+@since  0.3
+@see    OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
+@param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
+@param  array   $sidebar_data  The sidebar settings
+```
+
 ***
 
 `ocs_custom_content_sidebar_{$sidebar_id}`  
-Action to hook into the sidebar content
+Action to hook into the sidebar content instead of using a WP Sidebar of WP Menu
 
 ```
 @since  0.3
