@@ -2,7 +2,12 @@
 
 `ocs_website_before_hook` & `ocs_website_after_hook`  
 Change the before and after hooks with filters. This will disable the option on the settings page.
-Both have only one parameter (string).
+
+```
+@since  0.3
+@param  string  $hook  The hook name/identifier
+@return string  $hook
+```
 
 ***
 
