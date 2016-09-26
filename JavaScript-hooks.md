@@ -43,12 +43,13 @@ function ocsAfterInitHook() {
 	/**
 	 * Change the whole setup to be as your own liking
 	 * The setupTriggers function is called by default
-	 * This is a fragment of code from the default frontend JS of the plugin
+	 * This is a slightly modified fragment of code from the default frontend JS of this plugin
 	 */
 	ocsOffCanvasSidebars.setupTriggers = function() {
 		var controller = ocsOffCanvasSidebars.slidebarsController;
+		var id = 'left';
 
-		$( document ).on( 'touchend click', '.ocs-toggle-' + id, function( e ) {
+		jQuery( document ).on( 'touchend click', '.ocs-toggle-' + id, function( e ) {
 			// Stop default action and bubbling
 			e.stopPropagation();
 			e.preventDefault();
