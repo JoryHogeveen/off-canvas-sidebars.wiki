@@ -16,6 +16,8 @@ Add content before or after an off canvas sidebar
 @param  array   $sidebar_data  The sidebar settings
 ```
 
+***
+
 `ocs_wp_nav_menu_args`  
 Filter nav menu args  
 Please note that the ID will be overwritten!
@@ -28,6 +30,8 @@ Please note that the ID will be overwritten!
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
 ```
+
+***
 
 `ocs_custom_content_sidebar_{$sidebar_id}`  
 Action to hook into the sidebar content
