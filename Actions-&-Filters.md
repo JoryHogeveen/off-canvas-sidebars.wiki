@@ -15,6 +15,7 @@ Filter the classes for a sidebar
 @param  array   $classes       Classes
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
+@return array   $classes
 ```
 
 ***
@@ -30,6 +31,7 @@ Please note that the ID will be overwritten!
 @param  array   $args          The register_sidebar() arguments
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
+@return array   $args
 ```
 
 ***
@@ -45,6 +47,7 @@ Please note that the ID will be overwritten!
 @param  array   $args          The wp_nav_menu() arguments
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
+@return array   $args
 ```
 
 ## Actions
