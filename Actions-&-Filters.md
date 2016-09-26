@@ -1,15 +1,25 @@
 ## Filters
 
-`ocs_website_before_hook` & `ocs_website_after_hook`
+`ocs_website_before_hook` & `ocs_website_after_hook`  
 Change the before and after hooks with filters. This will disable the option on the settings page.
 Both have only one parameter (string).
 
 ## Actions
 
-`ocs_custom_content_sidebar_before` & `ocs_custom_content_sidebar_after`
+`ocs_custom_content_sidebar_before` & `ocs_custom_content_sidebar_after`  
 Add content before or after an off canvas sidebar
 
 * **@since** 0.3
 * **@see** OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
 * **@param**  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 * **@param**  array   $sidebar_data  The sidebar settings
+
+`ocs_wp_nav_menu_args`  
+Filter nav menu args
+
+* **@since** 0.3
+* **@see** https://developer.wordpress.org/reference/functions/wp_nav_menu/
+* **@see** OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
+* **@param**  array  $args          The wp_nav_menu() arguments
+* **@param**  string $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
+* **@param**  array  $sidebar_data  The sidebar settings
