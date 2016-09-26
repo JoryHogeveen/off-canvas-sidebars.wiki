@@ -1,4 +1,4 @@
-`the_ocs_off_canvas_sidebar( $sidebars = false );`
+`the_ocs_off_canvas_sidebar();`
 
 ```
 @since  0.3
@@ -15,3 +15,5 @@ Example: `the_ocs_off_canvas_sidebar( 'left' );`
 
 3. If you pass an array of strings it will echo each off-canvas sidebar that matches with one of the passed strings.  
 Example: `the_ocs_off_canvas_sidebar( array( 'left', 'right', 'top' ) );`
+
+Your sidebar ID's can be found at Appearances > Off-Canvas Sidebars > Sidebars
