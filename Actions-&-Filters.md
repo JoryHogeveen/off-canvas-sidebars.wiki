@@ -27,3 +27,14 @@ Please note that the ID will be overwritten!
 @param  array   $args          The wp_nav_menu() arguments
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
+```
+
+`ocs_custom_content_sidebar_{$sidebar_id}`  
+Action to hook into the sidebar content
+
+```
+@since  0.3
+@see    OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
+@param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
+@param  array   $sidebar_data  The sidebar settings
+```
