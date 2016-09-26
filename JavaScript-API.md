@@ -2,7 +2,7 @@
 * [Methods](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#methods)
 * [Hooks](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#hooks)
 
-## Object
+# Object
 
 Global Off-Canvas Sidebars object: `ocsOffCanvasSidebars`
 
