@@ -1,6 +1,22 @@
 Global Off-Canvas Sidebars object: `ocsOffCanvasSidebars`
 
+Methods:
+
+`setupTriggers` (overwritable)  
+Setup all default triggers (default functionality from the plugin)
+
+`setSidebarDefaultSettings` (overwritable)
+Set the default settings for sidebars (by default only if they are not found)
+
+`_getSetting` (internal function, do not overwrite)  
+Get the global setting or the sidebar setting (if set to overwrite)
+
+`_checkDisableOver` (internal function, do not overwrite)  
+Validate the disable_over setting ( using `_getSetting()` )
+
 ***
+
+## Hooks
 
 `ocsBeforeInitHook();` & `ocsAfterInitHook();`  
 Function call before and/or after initializing.  
