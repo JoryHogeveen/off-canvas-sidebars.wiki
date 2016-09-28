@@ -4,7 +4,7 @@
 
 ## Filters
 
-`ocs_website_before_hook` & `ocs_website_after_hook`  
+### `ocs_website_before_hook` & `ocs_website_after_hook`  
 Change the before and after hooks with filters. This will disable the option on the settings page.
 
 ```
@@ -15,7 +15,7 @@ Change the before and after hooks with filters. This will disable the option on 
 
 ***
 
-`ocs_sidebar_classes`
+### `ocs_sidebar_classes`
 Filter the classes for a sidebar
 
 ```
@@ -29,7 +29,7 @@ Filter the classes for a sidebar
 
 ***
 
-`ocs_register_sidebar_args`  
+### `ocs_register_sidebar_args`  
 Filter the register_sidebar arguments  
 Please note that the ID will be overwritten!
 
@@ -45,7 +45,7 @@ Please note that the ID will be overwritten!
 
 ***
 
-`ocs_wp_nav_menu_args`  
+### `ocs_wp_nav_menu_args`  
 Filter nav menu arguments  
 Please note that the ID will be overwritten!
 
@@ -61,21 +61,21 @@ Please note that the ID will be overwritten!
 
 ## Actions
 
-`ocs_container_before`  
+### `ocs_container_before`  
 Add content before the site container
 
-`ocs_container_inner_before`  
+### `ocs_container_inner_before`  
 Add content before other content in the site container
 
-`ocs_container_inner_after`  
+### `ocs_container_inner_after`  
 Add content after other content in the site container
 
-`ocs_container_after`  
+### `ocs_container_after`  
 Add content after the site container
 
 ***
 
-`ocs_custom_content_sidebar_before` & `ocs_custom_content_sidebar_after`  
+### `ocs_custom_content_sidebar_before` & `ocs_custom_content_sidebar_after`  
 Add content before or after an off canvas sidebar
 
 ```
@@ -87,7 +87,7 @@ Add content before or after an off canvas sidebar
 
 ***
 
-`ocs_custom_content_sidebar_{$sidebar_id}`  
+### `ocs_custom_content_sidebar_{$sidebar_id}`  
 Action to hook into the sidebar content instead of using a WP Sidebar of WP Menu
 
 ```
