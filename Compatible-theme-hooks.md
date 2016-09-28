@@ -1,7 +1,7 @@
 These are hooks you can use as alternatives for `website_before` and `website_after` to integrate Off-Canvas Sidebars with your theme.
 Please let me know if your theme has similar hooks built in by default so I can add them to this list.
 
-**Beaver Builder**
+**Beaver Builder** _(When you use the full theme)_
 * `fl_body_open`
 * `fl_body_close`
 
