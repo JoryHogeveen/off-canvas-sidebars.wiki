@@ -2,13 +2,13 @@ These are hooks you can use as alternatives for `website_before` and `website_af
 Please let me know if your theme has similar hooks built in by default so I can add them to this list.
 
 **Genesis:** _(No changes needed, Genesis is supported by default)_  
-* genesis_before
-* genesis_after
+* `genesis_before`
+* `genesis_after`
 
 **Beaver Builder**
-* fl_body_open
-* fl_body_close
+* `fl_body_open`
+* `fl_body_close`
 
 **Vantage**
-* vantage_before_page_wrapper
-* vantage_after_page_wrapper
+* `vantage_before_page_wrapper`
+* `vantage_after_page_wrapper`
