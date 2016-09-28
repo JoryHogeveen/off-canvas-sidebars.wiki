@@ -4,7 +4,7 @@
 
 ## Functions
 
-`the_ocs_off_canvas_sidebar();`
+### `the_ocs_off_canvas_sidebar();`
 
 ```
 @since  0.3
