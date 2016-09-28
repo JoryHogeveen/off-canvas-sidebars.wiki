@@ -3,6 +3,7 @@ Welcome to the off-canvas-sidebars wiki!
 This information is based on version 0.3 [#10](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/10)
 
 ## Theme setup
+* [Setup options](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Theme-setup)
 * [A list of themes with compatible hooks to use](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)
 
 ## API
