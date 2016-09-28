@@ -8,3 +8,6 @@ Welcome to the off-canvas-sidebars wiki!
     * [Properties](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#properties)
     * [Methods](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#methods)
     * [Hooks](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#hooks)
+
+**Theme setup**
+* [A list of themes with compatible hooks to use](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)
