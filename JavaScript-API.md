@@ -1,6 +1,6 @@
-* [Properties](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#properties)
-* [Methods](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#methods)
-* [Hooks](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#hooks)
+* [Properties](#properties)
+* [Methods](#methods)
+* [Hooks](#hooks)
 
 # Object
 
