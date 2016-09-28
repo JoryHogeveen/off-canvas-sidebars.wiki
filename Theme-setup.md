@@ -35,7 +35,7 @@ The final output of your theme should be similar to this:
 ```
 
 ## Custom theme setup
-*	Please [click here for documentation](https://www.adchsm.com/slidebars/help/usage/ "click here for documentation").
+*	Please [click here for documentation on the Slidebars jQuery plugin](https://www.adchsm.com/slidebars/help/usage/ "click here for documentation").
 *	Disable the front-end option in the settings page under the Appearances menu.
 *	Scripts and styles will still be included!
 *	[Click here for info on available actions and filters](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Actions-&-Filters "Click here for info on available actions and filters")
