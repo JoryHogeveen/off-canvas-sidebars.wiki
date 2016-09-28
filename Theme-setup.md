@@ -5,7 +5,11 @@
 There are more themes with similar implementations like Genesis to insert code before and after the website HTML through actions hooks.  
 [See a full list here with currently known themes](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)
 
-## Manual Theme setup
+For other themes there are two options.
+* **[Simple theme setup:](#simple-theme-setup)** Just add two lines of code and use the frontend functionalities from this plugin
+* **[Custom theme setup:](#custom-theme-setup)** Disable the frontend rendering of HTML by this plugins and make your theme compatible yourself like you want.
+
+## Simple theme setup
 First of all, I strongly advice to create a child theme if you didn't already! [Click here for more information](https://codex.wordpress.org/Child_Themes "Click here for more information").
 
 Add this code directly after the &lt;body&gt; tag. This is probably located in the header.php or index.php theme file.
