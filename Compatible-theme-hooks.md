@@ -9,6 +9,6 @@ Please let me know if your theme has similar hooks built in by default so I can 
 * `fl_body_open`
 * `fl_body_close`
 
-**Vantage**
+**Vantage** SiteOrigin
 * `vantage_before_page_wrapper`
 * `vantage_after_page_wrapper`
