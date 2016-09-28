@@ -1,5 +1,7 @@
 Welcome to the off-canvas-sidebars wiki!
 
+This information is based on v0.3
+
 * [PHP API](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API)
     * [Functions](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API#functions)
     * [Filters](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Actions-&-Filters#filters)
