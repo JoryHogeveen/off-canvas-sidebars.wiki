@@ -2,9 +2,7 @@
 * [Methods](#methods)
 * [Hooks](#hooks)
 
-# Object
-
-Global Off-Canvas Sidebars object: `ocsOffCanvasSidebars`
+# Gloval Object `ocsOffCanvasSidebars`
 
 ## Properties
 
@@ -37,7 +35,7 @@ If set to `true` the user is swiping
 
 ## Methods:
 
-`setupTriggers` (overwritable)  
+**`setupTriggers`** (overwritable)  
 Setup all default triggers (default functionality from the plugin)
 
 `setSidebarDefaultSettings` (overwritable)
@@ -53,7 +51,7 @@ Validate the disable_over setting ( using `_getSetting()` )
 
 ## Hooks
 
-`ocsBeforeInitHook();` & `ocsAfterInitHook();`  
+### `ocsBeforeInitHook();` & `ocsAfterInitHook();`  
 Function call before and/or after initializing.  
 These functions will be called automatically when they are defined as functions in your scripts
 
