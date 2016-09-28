@@ -20,14 +20,14 @@ Add this code directly after the site content, before the wp_footer() function. 
 *Important: This code needs to be a direct child of the &lt;body&gt; tag!*
 
 The final output of your theme should be similar to this:
-```html
+```HTML+PHP
 <html>
 	<head>
-		** HEADER CONTENT **
+		/** HEADER CONTENT **/
 	</head>
 	<body>
 		<?php do_action('website_before'); ?>
-		** WEBSITE CONTENT **
+		/** WEBSITE CONTENT **/
 		<?php do_action('website_after'); ?>
 		<?php wp_footer(); ?>
 	</body>
