@@ -12,12 +12,12 @@ text     The text to show.                      Default: ''
 attr     List of other attributes to add        Format:  key : value ; key : value
 ```
 
-1. Example 1 (simple shortcode with all options):  
+**Example 1**: Simple shortcode with all options:  
 ```
 [ocs_trigger id="left" action="open" element="a" button="1" text="My trigger button!" attr="href: #; rel: nofollow; alt: Yay!!"]
 ```
 
-2. Example 2 (nested shortcode with some options):  
+**Example 2**: Nested shortcode with some options:  
 ```
 [ocs_trigger id="right" attr="type:button;alt:Yay!!"]My trigger button text[/ocs_trigger]
 ```
