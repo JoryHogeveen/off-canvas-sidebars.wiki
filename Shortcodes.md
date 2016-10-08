@@ -18,22 +18,22 @@ _Note: You can also use `attributes` instead of `attr` for readability. (if both
 [ocs_trigger id="left" text="Click here!"]
 ```
 
-**Example 1**: Simple shortcode with all options:  
+**Example 2**: Simple shortcode with all options:  
 ```
 [ocs_trigger id="left" action="open" element="a" button="1" text="My trigger button!" attr="href: #; rel: nofollow; alt: Yay!!"]
 ```
 
-**Example 2**: Nested shortcode with some options:  
+**Example 3**: Nested shortcode with some options:  
 ```
 [ocs_trigger id="right" attr="type:button;alt:Yay!!"]My trigger button text[/ocs_trigger]
 ```
 
-**Example 3**: Nested shortcode around an image:
+**Example 4**: Nested shortcode around an image:
 ```
 [ocs_trigger id="left" action="toggle" element="span"]<img src="http://yourdomain/etc" />[/ocs_trigger]
 ```
 
-**Example 4**: Simple shortcode with image output:
+**Example 5**: Simple shortcode with image output:
 ```
 [ocs_trigger id="left" element="img" attr="src:http://yourdomain/etc"]
 ```
