@@ -5,7 +5,7 @@ This can be a simple shortcode or a nested shortcode.
 **Arguments:**
 ```
 id       (Required) The off-canvas sidebar ID.
-action   The trigger action.                    Default: toggle
+action   The trigger action.                    **Default**: toggle
 element  The HTML element.                      Default: button
 button   Add a button class? 0 = no, 1 = yes.   Default: 0
 text     The text to show.                      Default: ''
