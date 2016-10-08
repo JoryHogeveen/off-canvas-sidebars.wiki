@@ -36,7 +36,7 @@ Your sidebar ID's can be found at **Appearances > Off-Canvas Sidebars > Sidebars
     @type  string      action   The trigger action. Default: toggle
     @type  string      element  The HTML element. Default: button
     @type  int|string  button   Add a button class? 0 = no, 1 = yes. Default: 0
-    @type  string      text     The text to show. Default: ''
+    @type  string      text     The text to show (supports HTML). Default: ''
     @type  array       attr     Other attributes to add {
          Format: attribute name (array key) => attribute value
     }
