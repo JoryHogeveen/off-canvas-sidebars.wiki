@@ -17,7 +17,7 @@ attr     List of other attributes to add        Format:  key : value ; key : val
 [ocs_trigger id="left" action="open" element="a" button="1" text="My trigger button!" attr="href: #; rel: nofollow; alt: Yay!!"]
 ```
 
-2. Example 2 (nested shortcode with some options:  
+2. Example 2 (nested shortcode with some options):  
 ```
 [ocs_trigger id="right" attr="type:button;alt:Yay!!"]My trigger button text[/ocs_trigger]
 ```
