@@ -23,3 +23,31 @@ This will echo the sidebar with all content and necessary attributes. Though the
 **Example**: `the_ocs_off_canvas_sidebar( array( 'left', 'right', 'top' ) );`
 
 Your sidebar ID's can be found at **Appearances > Off-Canvas Sidebars > Sidebars**
+
+***
+
+### `the_ocs_control_trigger();`
+
+```
+@since  0.3.x (dev)
+@param  array   $atts {
+    Required array of arguments
+    @type  string      id       (Required) The off-canvas sidebar ID.
+    @type  string      action   The trigger action. Default: toggle
+    @type  string      element  The HTML element. Default: button
+    @type  int|string  button   Add a button class? 0 = no, 1 = yes. Default: 0
+    @type  string      text     The text to show. Default: ''
+    @type  array       attr     Other attributes to add {
+         Format: attribute name (array key) => attribute value
+    }
+}
+@param  string  $content  (Optional) $content
+@return string
+```
+
+Output a trigger element for off-canvas sidebars
+
+1. If you pass no variables it will echo all available off-canvas sidebars.  
+**Example**: `the_ocs_off_canvas_sidebar( array( 'id' => 'left' ) );`
+
+Your sidebar ID's can be found at **Appearances > Off-Canvas Sidebars > Sidebars**
