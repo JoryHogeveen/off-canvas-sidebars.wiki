@@ -5,11 +5,11 @@ This can be a simple shortcode or a nested shortcode.
 **Arguments:**
 ```
 id       (Required) The off-canvas sidebar ID.
-action   The trigger action.                    Default: toggle
-element  The HTML element.                      Default: button
-button   Add a button class? 0 = no, 1 = yes.   Default: 0
-text     The text to show. (supports HTML)      Default: ''
-attr     List of other attributes to add        Format:  key : value ; key : value
+action   The trigger action. (toggle, open or close)   Default: toggle
+element  The HTML element.                             Default: button
+button   Add a button class? 0 = no, 1 = yes.          Default: 0
+text     The text to show. (supports HTML)             Default: ''
+attr     List of other attributes to add               Format:  key : value ; key : value
 ```
 _Note: You can also use `attributes` instead of `attr` for readability. (if both are used, `attributes` is ignored)_
 
