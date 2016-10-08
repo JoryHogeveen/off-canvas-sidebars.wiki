@@ -22,3 +22,13 @@ _Note: You can also use `attributes` instead of `attr` for readability. (if both
 ```
 [ocs_trigger id="right" attr="type:button;alt:Yay!!"]My trigger button text[/ocs_trigger]
 ```
+
+**Example 3**: Nested shortcode around an image:
+```
+[ocs_trigger id="left" action="toggle" element="span"]<img src="http://yourdomain/etc" />[/ocs_trigger]
+```
+
+**Example 4**: Simple shortcode with image output:
+```
+[ocs_trigger id="left" element="img" attr="src:http://yourdomain/etc"]
+```
