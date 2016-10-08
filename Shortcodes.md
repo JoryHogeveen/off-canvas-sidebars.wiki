@@ -11,7 +11,7 @@ button   Add a button class? 0 = no, 1 = yes.   Default: 0
 text     The text to show.                      Default: ''
 attr     List of other attributes to add        Format:  key : value ; key : value
 ```
-_Note: You can also use `attributes` instead of `attr` for readability. (if both are used, `attributes is ignored`)_
+_Note: You can also use `attributes` instead of `attr` for readability. (if both are used, `attributes` is ignored)_
 
 **Example 1**: Simple shortcode with all options:  
 ```
