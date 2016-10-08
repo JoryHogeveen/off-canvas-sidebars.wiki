@@ -13,6 +13,11 @@ attr     List of other attributes to add               Format:  key : value ; ke
 ```
 _Note: You can also use `attributes` instead of `attr` for readability. (if both are used, `attributes` is ignored)_
 
+**Example 1**: Simple shortcode with basic options:  
+```
+[ocs_trigger id="left" text="Click here!"]
+```
+
 **Example 1**: Simple shortcode with all options:  
 ```
 [ocs_trigger id="left" action="open" element="a" button="1" text="My trigger button!" attr="href: #; rel: nofollow; alt: Yay!!"]
