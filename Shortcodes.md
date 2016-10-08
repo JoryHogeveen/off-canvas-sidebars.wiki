@@ -1,4 +1,4 @@
-### `[ocs_trigger]`
+### `[ocs_trigger]` / `[ocs_trigger][/ocs_trigger]`
 
 This can be a simple shortcode or a nested shortcode.
 
