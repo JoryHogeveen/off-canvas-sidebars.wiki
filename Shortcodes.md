@@ -2,7 +2,7 @@
 
 This can be a simple shortcode or a nested shortcode.
 
-Arguments:
+**Arguments:**
 ```
 id       (Required) The off-canvas sidebar ID.
 action   The trigger action.                    Default: toggle
