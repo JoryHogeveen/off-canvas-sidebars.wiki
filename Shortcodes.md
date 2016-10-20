@@ -11,7 +11,9 @@ element  The HTML element.                             Default: button
 class    Add extra classes? Also accepts a string with classes separated with a space
 attr     List of other attributes to add               Format:  key : value ; key : value
 ```
-_Note: You can also use `attributes` instead of `attr` for readability. (if both are used, `attributes` is ignored)_
+**_Notes:_**
+- _You can also use `attributes` instead of `attr` for readability. (if both are used, `attributes` is ignored)_
+- _You can also use `classes` instead of `class` for readability. (if both are used, `classes` is ignored)_
 
 **Example 1**: Simple shortcode with basic options:  
 ```
