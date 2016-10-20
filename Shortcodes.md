@@ -12,6 +12,7 @@ class    Add extra classes? Also accepts a string with classes separated with a 
 attr     List of other attributes to add               Format:  key : value ; key : value
 ```
 **_Notes:_**
+- _If you want to use HTML with attributes in `text` a nested shortcode is required!_
 - _You can also use `attributes` instead of `attr` for readability. (if both are used, `attributes` is ignored)_
 - _You can also use `classes` instead of `class` for readability. (if both are used, `classes` is ignored)_
 
