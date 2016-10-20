@@ -5,10 +5,10 @@ This can be a simple shortcode or a nested shortcode.
 **Arguments:**
 ```
 id       (Required) The off-canvas sidebar ID.
+text     The text to show. (supports HTML)
 action   The trigger action. (toggle, open or close)   Default: toggle
 element  The HTML element.                             Default: button
-button   Add a button class? 0 = no, 1 = yes.          Default: 0
-text     The text to show. (supports HTML)             Default: ''
+class    Add extra classes? Also accepts a string with classes separated with a space
 attr     List of other attributes to add               Format:  key : value ; key : value
 ```
 _Note: You can also use `attributes` instead of `attr` for readability. (if both are used, `attributes` is ignored)_
@@ -20,7 +20,7 @@ _Note: You can also use `attributes` instead of `attr` for readability. (if both
 
 **Example 2**: Simple shortcode with all options:  
 ```
-[ocs_trigger id="left" action="open" element="a" button="1" text="My trigger button!" attr="href: #; rel: nofollow; alt: Yay!!"]
+[ocs_trigger id="left" action="open" element="a" class="button" text="My trigger button!" attr="href: #; rel: nofollow; alt: Yay!!"]
 ```
 
 **Example 3**: Nested shortcode with some options:  
