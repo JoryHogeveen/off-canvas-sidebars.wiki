@@ -29,15 +29,15 @@ Your sidebar ID's can be found at **Appearances > Off-Canvas Sidebars > Sidebars
 ### `the_ocs_control_trigger();`
 
 ```
-@since  0.3.x (dev)
+@since  0.4
 @param  array   $atts {
     Required array of arguments
-    @type  string      id       (Required) The off-canvas sidebar ID.
-    @type  string      action   The trigger action. Default: toggle
-    @type  string      element  The HTML element. Default: button
-    @type  int|string  button   Add a button class? 0 = no, 1 = yes. Default: 0
-    @type  string      text     The text to show (supports HTML). Default: ''
-    @type  array       attr     Other attributes to add {
+    @type  string         id       (Required) The off-canvas sidebar ID.
+    @type  string         text     The text to show (supports HTML). Default: ''
+    @type  string         action   The trigger action. Default: toggle
+    @type  string         element  The HTML element. Default: button
+    @type   array|string  class    Add extra classes? Also accepts a string with classes separated with a space
+    @type  array          attr     Other attributes to add {
          Format: attribute name (array key) => attribute value
     }
 }
