@@ -47,7 +47,6 @@ Your sidebar ID's can be found at **Appearances > Off-Canvas Sidebars > Sidebars
 
 Output a trigger element for off-canvas sidebars
 
-1. If you pass no variables it will echo all available off-canvas sidebars.  
-**Example**: `the_ocs_off_canvas_sidebar( array( 'id' => 'left' ) );`
+**Example**: `the_ocs_off_canvas_sidebar( array( 'id' => 'left', 'text' => 'Click me!' ) );`
 
 Your sidebar ID's can be found at **Appearances > Off-Canvas Sidebars > Sidebars**
