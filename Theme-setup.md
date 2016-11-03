@@ -20,7 +20,7 @@ Add this code directly after the site content, before the wp_footer() function. 
 *Important: This code needs to be a direct child of the &lt;body&gt; tag!*
 
 The final output of your theme should be similar to this:
-```HTML+PHP
+```PHP
 <html>
 	<head>
 		/** HEADER CONTENT **/
