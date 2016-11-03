@@ -27,7 +27,7 @@ The final output of your theme should be similar to this:
 	</head>
 	<body>
 		<?php do_action('website_before'); ?>
-		/** WEBSITE CONTENT **/
+		<!-- WEBSITE CONTENT -->
 		<?php do_action('website_after'); ?>
 		<?php wp_footer(); ?>
 	</body>
