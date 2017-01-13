@@ -31,6 +31,10 @@ This will use the attributes as settings instead of this objects settings
 Used to prevent an actual swipe event to behave like a click. (bug in some browsers)  
 If set to `true` the user is swiping
 
+**`_debug`** (boolean)  
+Since: 0.4  
+Is debug mode enabled? (`WP_DEBUG`)
+
 ***
 
 ### Methods:
