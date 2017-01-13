@@ -51,67 +51,10 @@ Validate the disable_over setting ( using `_getSetting()` )
 
 ### Hooks
 
-#### `ocsBeforeInitHook();` & `ocsAfterInitHook();`  
-Function call before and/or after initializing.  
-These functions will be called automatically when they are defined as functions in your scripts
+Since: 0.4
 
-**Example 1:**  
-```js
-function ocsBeforeInitHook() {
-	/**
-	 * Change the site_close setting
-	 * This will close the sidebar when clicking on the main website
-	 * (This is true by default)
-	 */
-	ocsOffCanvasSidebars.site_close = true;
+**`$(window).trigger( 'ocs_loaded', this );`**
+Triggers before Slidebars is loaded
 
-	/**
-	 * Change the disable_over setting
-	 * This will disable the off-canvas sidebars when the window width is above 1000 pixels
-	 */
-	ocsOffCanvasSidebars.disable_over = 1000;
-
-	/**
-	 * Change the hide_control_classes setting
-	 * This will hide the off-canvas sidebars control classes when the window width is 
-	 * above pixels set in disable_over
-	 */
-	ocsOffCanvasSidebars.hide_control_classes = true;
-
-	/**
-	 * Change the scroll_lock setting
-	 * This will disable scrolling in the main website when a off-canvas sidebar is active
-	 */
-	ocsOffCanvasSidebars.scroll_lock = true;
-}
-```
-
-**Example 2:**  
-```js
-function ocsAfterInitHook() {
-	/**
-	 * Change the whole setup to be as your own liking
-	 * The setupTriggers function is called by default
-	 * This is a slightly modified fragment of code from the default frontend JS of this plugin
-	 */
-	ocsOffCanvasSidebars.setupTriggers = function() {
-		var controller = ocsOffCanvasSidebars.slidebarsController;
-		var id = 'left';
-
-		jQuery( document ).on( 'touchend click', '.ocs-toggle-' + id, function( e ) {
-			// Stop default action and bubbling
-			e.stopPropagation();
-			e.preventDefault();
-
-			// Prevent touch+swipe
-			if ( true === ocsOffCanvasSidebars._touchmove ) {
-				return;
-			}
-			// Toggle the slidebar with respect for the disable_over setting
-			if ( ocsOffCanvasSidebars._checkDisableOver( 'ocs-' + id ) ) {
-				controller.toggle( 'ocs-' + id );
-			}
-		} );
-	};
-}
-```
+**`$(window).trigger( 'ocs_initialized', this );`**
+Triggers after Slidebars is loaded
