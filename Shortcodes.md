@@ -1,3 +1,5 @@
+**Since: 0.4**
+
 ### `[ocs_trigger]` | `[ocs_trigger]Content[/ocs_trigger]`
 
 This can be a simple shortcode or a nested shortcode.
