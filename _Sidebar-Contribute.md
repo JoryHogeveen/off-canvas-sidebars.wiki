@@ -1,5 +1,5 @@
 * [New issue](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/new)
-* [New pull request](https://github.com/JoryHogeveen/off-canvas-sidebars/compare)
+* [New pull request](https://github.com/JoryHogeveen/off-canvas-sidebars/compare) - _Please read the [guidelines](https://github.com/JoryHogeveen/off-canvas-sidebars/blob/master/.github/CONTRIBUTING.md)!_
 * [View on WordPress.org](https://nl.wordpress.org/plugins/off-canvas-sidebars/)
 * [Help translating this plugin!](https://translate.wordpress.org/projects/wp-plugins/off-canvas-sidebars)
 * [Review - Give 5 stars on WordPress.org!](https://wordpress.org/support/plugin/off-canvas-sidebars/reviews/)
