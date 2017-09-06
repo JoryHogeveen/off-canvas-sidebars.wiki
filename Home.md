@@ -1,4 +1,4 @@
-# Welcome to the off-canvas-sidebars wiki!
+# Welcome to the Off-Canvas Sidebars wiki!
 
 This information is based on version 0.4 [#25](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/25)
 
