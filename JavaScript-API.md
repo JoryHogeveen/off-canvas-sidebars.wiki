@@ -18,7 +18,7 @@ This will hide the off-canvas sidebars control elements by their classes when th
 **`scroll_lock`** (boolean)  
 This will disable scrolling in the main website when a off-canvas sidebar is active
 
-**`sidebars`** (array)  
+**`sidebars`** (object of objects)  
 The off-canvas sidebars and their settings
 
 **`slidebarsController`** (object)  
