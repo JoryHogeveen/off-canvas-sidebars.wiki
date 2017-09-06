@@ -57,8 +57,14 @@ Validate the disable_over setting ( using `_getSetting()` )
 
 Since: 0.4
 
-**`$(window).trigger( 'ocs_loaded', this );`**  
+**`$(window).trigger( 'ocs_before', this );`**  
 Triggers before Slidebars is loaded
 
-**`$(window).trigger( 'ocs_initialized', this );`**  
+**`$(window).trigger( 'ocs_loaded', this );`**  
 Triggers after Slidebars is loaded
+
+**`$(window).trigger( 'ocs_initialized', this );`**  
+Triggers after Slidebars is initialized
+
+**`$(window).trigger( 'ocs_after', this );`**  
+Triggers after full initialization
