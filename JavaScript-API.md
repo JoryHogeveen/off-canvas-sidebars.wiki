@@ -24,8 +24,17 @@ The off-canvas sidebars and their settings
 **`slidebarsController`** (object)  
 The Slidebars instance
 
+**`container`** (jQuery object)  
+The site container element (top level)
+
 **`useAttributeSettings`**  (boolean)  
 This will use the attributes as settings instead of this objects settings
+
+**`legacy_css`** (boolean)  
+Is OCS in legacy CSS (CSS2) mode?
+
+**`_toolbar`** (boolean)  
+Is the WP Admin Bar shown?
 
 **`_touchmove`** (boolean)  
 Used to prevent an actual swipe event to behave like a click. (bug in some browsers)  
