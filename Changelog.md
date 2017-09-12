@@ -1,0 +1,67 @@
+## [0.4](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.4)
+*	**Feature:** `[ocs_trigger]` shortcode to display trigger buttons/elements anywhere you like, [click here for documentation](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Shortcodes). [#24](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/24)
+	*	Shortcode generator available in the settings page.
+	*	Integrate a shortcode generator with the WP Editor. [#32](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/32)
+*	**Enhancement:** New "Legacy CSS" mode. Modified the Slidebars library to support older CSS2 animations. Can fix a lot of issues with fixed elements. [#26](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/26)
+*	**Compatibility:** Modified the default Slidebars CSS to support anchor links and common smooth scroll implementations.
+*	**Compatibility:** Some enhancements for compatibility with the WP Admin Bar.
+*	**UI:** Improve widget UI [#27](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/27)
+*	**Fix:** Enhance the codebase to be more aligned with the WP coding standards with CodeClimate.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/25)
+
+## [0.3.1.1](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.3.1.1)
+*	**Fix:** Settings page checkbox bug when saving
+
+## [0.3.1](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.3.1)
+*	**Feature:** Allow changing this plugin capability to show the settings page
+*	**Fix:** Update fixed element compat for the new Slidebars version (still experimental, Slidebars still doesn't fully support fixed elements within the site container)
+*	**Fix:** Don't echo empty sidebar CSS selectors if no styles are set
+*	**UI:** Set `.ocs-button` to `cursor: pointer;` by default
+*	Update textdomain hook
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/23)
+
+## [0.3](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.3)
+*	**Feature:** Allow sidebars to overwrite some general settings
+*	**Feature:** Option to set padding to sidebars
+*	**Feature:** Option to choose other content types than only a WP sidebar for an off-canvas sidebar
+*	**Feature:** Option to set your own CSS prefix (some classes are fixes to `ocs` and can't be changed, the prefix `ocs` is also the default prefix for new installations)
+*	**Feature:** Added various actions, filters and JS hooks - [Click here for info](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki)
+*	**Feature:** OCS API functions to output off canvas sidebars in your theme instead of using this plugin frontend functions - [Click here for info](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API)
+*	**Fix:** Sidebar ID validation wasn't correct
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/10)
+
+## [0.2.2](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.2.2)
+*	**Feature:** Option to set the animation speed for sidebars
+*	**Feature:** Option to use the FastClick library - [Click here for info](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/9 "Click here for info")
+*	**Fix:** Disabling sidebars on global settings page didn't work
+
+## [0.2.1](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.2.1)
+*	**Fix:** Add touch events for iOS mobile device compatibility
+*	**Enhancement:** Added some actions for front-end (see Other Notes)
+
+## [0.2.0.1](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.2.0.1)
+*	**Fix:** Global variable bug
+*	**UI:** Improve settings page
+
+## [0.2](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.2)
+*	Update Slidebars plugin to v2.0.2: [click here for info](https://www.adchsm.com/slidebars/features/ "Slidebars Features")
+*	**Feature:** An unlimited amount of off-canvas sidebars (No longer just one left, one right)
+*	**Feature:** 2 new locations (top and bottom)
+*	**Feature:** 2 new effects (reveal and shift)
+*	**UI:** Improved settings pages
+*	**I18n:** Translations are now managed at [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/off-canvas-sidebars "translate.wordpress.org")
+*	Screenshots updated
+*	Tested with WordPress 4.6
+
+## [0.1.2](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.1.2)
+*	**Feature:** First experiment for compatibility with fixed elements within the site container with the use of `transform: translateZ` (needed for `-webkit-` and `-moz-` only). [See problem here](http://stackoverflow.com/questions/2637058/positions-fixed-doesnt-work-when-using-webkit-transform "See problem here")
+*	**Improvement:** Usage of a single instance of the class
+
+## [0.1.1](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.1.1)
+*	**Feature:** Added the option to change the website_before and website_after hook names
+
+## [0.1](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.1)
+Created from nothingness just to be one of the cool kids. Yay!
