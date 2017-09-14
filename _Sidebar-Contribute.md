@@ -1,3 +1,4 @@
+## Want to contribute?
 * [New issue](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/new)
 * [New pull request](https://github.com/JoryHogeveen/off-canvas-sidebars/compare) - _Please read the [guidelines](https://github.com/JoryHogeveen/off-canvas-sidebars/blob/master/.github/CONTRIBUTING.md)!_
 * [View on WordPress.org](https://nl.wordpress.org/plugins/off-canvas-sidebars/)
