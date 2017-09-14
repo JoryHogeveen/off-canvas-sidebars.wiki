@@ -1,6 +1,6 @@
 # Welcome to the Off-Canvas Sidebars wiki!
 
-This information is based on version 0.4 [#25](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/25)
+Last updated for version 0.4
 
 ## Getting started
 * [Theme setup options](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Theme-setup)
@@ -8,7 +8,7 @@ This information is based on version 0.4 [#25](https://github.com/JoryHogeveen/o
 * [Complete changelog](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Changelog)
 * [FAQ](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/FAQ)
 
-## API
+## Documentation
 * [PHP API](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API)
     * [Functions](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API#functions)
     * [Filters](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Actions-&-Filters#filters)
