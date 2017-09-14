@@ -5,6 +5,7 @@ This information is based on version 0.4 [#25](https://github.com/JoryHogeveen/o
 ## Theme setup
 * [Setup options](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Theme-setup)
 * [A list of themes with compatible hooks to use](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)
+* [FAQ](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/FAQ)
 
 ## API
 * [PHP API](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API)
