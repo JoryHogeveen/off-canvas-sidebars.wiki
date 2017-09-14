@@ -2,8 +2,8 @@
 
 This information is based on version 0.4 [#25](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/25)
 
-## Theme setup
-* [Setup options](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Theme-setup)
+## Getting started
+* [Theme setup options](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Theme-setup)
 * [A list of themes with compatible hooks to use](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)
 * [Complete changelog](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Changelog)
 * [FAQ](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/FAQ)
