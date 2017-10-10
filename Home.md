@@ -21,8 +21,8 @@ Last updated for version 0.4.1
 * [Complete changelog](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Changelog)
 
 ### You can find me here:
-*	[GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/ "GitHub")
 *	[Keraweb](http://www.keraweb.nl/ "Keraweb")
+*	[Keraweb @ Slack](https://keraweb.slack.com/ "Keraweb") (User `keraweb`)
 *	[LinkedIn](https://nl.linkedin.com/in/joryhogeveen "LinkedIn profile")
 
 ### Credits
