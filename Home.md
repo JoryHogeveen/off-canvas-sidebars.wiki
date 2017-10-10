@@ -1,6 +1,6 @@
 # Welcome to the Off-Canvas Sidebars wiki!
 
-Last updated for version 0.4
+Last updated for version 0.4.1
 
 ## Getting started
 * [Installation: Theme setup options](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Theme-setup)
