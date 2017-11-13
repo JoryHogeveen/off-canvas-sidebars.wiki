@@ -1,3 +1,11 @@
+## [0.4.2](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.4.2)
+*	**Enhancement:** Keep scrollbar visible when scroll lock is active. [#44](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/44) & [PR #45](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/45) 
+*	**Enhancement:** (Slidebars library) Make sure that percentage based widths are rounded to actual pixels to prevent 1px differences on display.
+*	**Fix:** PHP Notice on `fixed_elements` key.
+*	**Compatibility:** Tested with WordPress 4.9
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/43)
+
 ## [0.4.1](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.4.1)
 *	**Fix:** Loading the correct menu in an off-canvas sidebar was not working correctly. [#37](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/37)
 *	**Fix:** Scroll lock feature with CSS instead of JavaScript. [#39](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/39)
