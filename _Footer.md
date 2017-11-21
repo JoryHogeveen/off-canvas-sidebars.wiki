@@ -1,1 +1,1 @@
-![View Admin As](https://ps.w.org/off-canvas-sidebars/assets/banner-772x250.png)
+![View Admin As](https://raw.githubusercontent.com/JoryHogeveen/off-canvas-sidebars/master/.github/assets/banner-772x250.jpg)
