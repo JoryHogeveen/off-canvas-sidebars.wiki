@@ -96,3 +96,14 @@ Action to hook into the sidebar content instead of using a WP Sidebar of WP Menu
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
 ```
+
+***
+
+### `ocs_page_register_tabs`
+Register the plugin admin tabs.
+
+```
+@since   0.5
+@param   array  $tabs  Tab instances.
+@return  array  Array of tab instanced. Array key needs to be the tab ID.
+```
