@@ -66,12 +66,58 @@ Change the postbox classes for setting sections.
 @return  string
 ```
 
+***
+
+### `ocs_settings_parse_input`
+Filter the form input data before validation with defaults.
+
+```
+@since   0.5
+@param   array  $input    New form input.
+@param   array  $current  Current settings.
+@return  array
+```
+
+***
+
+### `ocs_settings_validate_input`
+Filter the parsed form data.
+Note: Required
+
+```
+@since   0.5
+@param   array  $data   Parsed input data.
+@param   array  $input  Original input.
+@return  array
+```
+
+***
+
+### `ocs_settings_capability_{$tab_name}`
+Change the capability required to access a setting tab.
+
+```
+@since   0.5
+@param   string  $capability  Default: `edit_theme_options`.
+@return  string
+```
+
 ## Actions
 
 ***
 
 ### `off_canvas_sidebar_settings`  
 Runs after the settings page is registered.
+
+```
+@since  0.5
+```
+
+***
+
+### `off_canvas_sidebar_settings_{$tab}`  
+Runs after all tab settings are registered.
+Note: without `ocs-` prefix.
 
 ```
 @since  0.5
