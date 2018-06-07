@@ -30,15 +30,18 @@ Your sidebar ID's can be found at **Appearances > Off-Canvas Sidebars > Sidebars
 
 ```
 @since  0.4
+@since  0.5  Add icon options.
 @param  array   $atts {
     Required array of arguments
-    @type  string         id       (Required) The off-canvas sidebar ID.
-    @type  string         text     The text to show (supports HTML). Default: ''
-    @type  string         action   The trigger action. Default: toggle
-    @type  string         element  The HTML element. Default: button
-    @type   array|string  class    Add extra classes? Also accepts a string with classes separated with a space
-    @type  array          attr     Other attributes to add {
-         Format: attribute name (array key) => attribute value
+    @type  string        $id               (Required) The off-canvas sidebar ID.
+    @type  string        $text             The text to show. Default: ''.
+    @type  string        $action           The trigger action. Default: `toggle`.
+    @type  string        $element          The HTML element. Default: `button`.
+    @type  array|string  $class            Add extra classes? Also accepts a string with classes separated with a space.
+    @type  string        $icon             Icon classes.
+    @type  string        $icon_location    The icon location (`before` or `after`). Default: `before`.
+    @type  array         $attr  {
+         Other attributes to add. Format: attribute name (array key) => attribute value
     }
 }
 @param  string  $content  (Optional) $content
