@@ -9,6 +9,9 @@
 **`site_close`** (boolean)  
 This will close the sidebar when clicking on the main website (`true` by default)
 
+**`link_close`** (boolean)  
+This will close the sidebar when clicking on a link (`true` by default)
+
 **`disable_over`** (numeric / pixels)  
 This will disable the off-canvas sidebars when the window width is above the set pixels
 
