@@ -20,7 +20,7 @@ Filter the classes for a sidebar
 
 ```
 @since  0.3
-@see    OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
+@see    OCS_Off_Canvas_Sidebars_Settings::$default_sidebar_settings for the sidebar settings
 @param  array   $classes       Classes
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
@@ -36,7 +36,7 @@ Please note that the ID will be overwritten!
 ```
 @since  0.3
 @see    https://codex.wordpress.org/Function_Reference/register_sidebar
-@see    OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
+@see    OCS_Off_Canvas_Sidebars_Settings::$default_sidebar_settings for the sidebar settings
 @param  array   $args          The register_sidebar() arguments
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
@@ -52,7 +52,7 @@ Please note that the ID will be overwritten!
 ```
 @since  0.3
 @see    https://developer.wordpress.org/reference/functions/wp_nav_menu/
-@see    OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
+@see    OCS_Off_Canvas_Sidebars_Settings::$default_sidebar_settings for the sidebar settings
 @param  array   $args          The wp_nav_menu() arguments
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
@@ -80,7 +80,7 @@ Add content before or after an off canvas sidebar
 
 ```
 @since  0.3
-@see    OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
+@see    OCS_Off_Canvas_Sidebars_Settings::$default_sidebar_settings for the sidebar settings
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
 ```
@@ -92,18 +92,7 @@ Action to hook into the sidebar content instead of using a WP Sidebar of WP Menu
 
 ```
 @since  0.3
-@see    OCS_Off_Canvas_Sidebars->default_sidebar_settings for the sidebar settings
+@see    OCS_Off_Canvas_Sidebars_Settings::$default_sidebar_settings for the sidebar settings
 @param  string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
 @param  array   $sidebar_data  The sidebar settings
-```
-
-***
-
-### `ocs_page_register_tabs`
-Register the plugin admin tabs.
-
-```
-@since   0.5
-@param   array  $tabs  Tab instances.
-@return  array  Array of tab instanced. Array key needs to be the tab ID.
 ```
