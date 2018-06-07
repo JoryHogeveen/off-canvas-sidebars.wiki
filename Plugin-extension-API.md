@@ -95,7 +95,7 @@ Note: Required
 
 ### `ocs_settings_capability_{$tab_filter_name}`
 Change the capability required to access a setting tab.  
-_Note: Normally the tab ID without `ocs-` prefix._
+_Note: `$tab_filter_name` is normally the tab ID without `ocs-` prefix._
 
 ```
 @since   0.5
@@ -118,7 +118,7 @@ Runs after the settings page is registered.
 
 ### `off_canvas_sidebar_settings_{$tab_filter_name}`  
 Runs after all tab settings are registered.  
-_Note: Normally the tab ID without `ocs-` prefix._
+_Note: `$tab_filter_name` is normally the tab ID without `ocs-` prefix._
 
 ```
 @since  0.5
