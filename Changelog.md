@@ -7,7 +7,7 @@
 *	**Enhancement:** Use data attributes to conform [W3C HTML5 specifications](http://www.w3.org/TR/html5/dom.html#embedding-custom-non-visible-data-with-the-data-*-attributes). [#50](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/50) 
 *	**Enhancement:** Add support links on plugins overview page.
 *	**Refactoring:** Separate classes for tabs, page and settings/validation. Enhances plugin option validation. [#38](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/38)
-*	**Refactoring:** Global OCS_DOMAIN constant
+*	**Refactoring:** Global OCS_DOMAIN constant.
 *	**Updated/Added:** Screenshots.
 
 Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/36)
