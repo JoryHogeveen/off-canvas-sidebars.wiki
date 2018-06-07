@@ -16,6 +16,7 @@ Last updated for version 0.4.1
     * [Properties](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#properties)
     * [Methods](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#methods)
     * [Hooks](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/JavaScript-API#hooks)
+* [Plugin extension API](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Plugin-extension-API)
 
 ## General info
 * [Complete changelog](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Changelog)
