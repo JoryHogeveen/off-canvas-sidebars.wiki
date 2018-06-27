@@ -59,6 +59,19 @@ Please note that the ID will be overwritten!
 @return array   $args
 ```
 
+***
+
+### `ocs_is_sidebar_enabled`
+Filter whether an off-canvas sidebar should be rendered.
+
+```
+@since   0.5.2
+@param   bool    $enabled       True if the sidebar is enabled in the sidebar settings, false otherwise.
+@param   string  $sidebar_id    The ID of this sidebar as configured in: Appearances > Off-Canvas Sidebars > Sidebars
+@param   array   $sidebar_data  The sidebar settings
+@return  bool
+```
+
 ## Actions
 
 ### `ocs_container_before`  
