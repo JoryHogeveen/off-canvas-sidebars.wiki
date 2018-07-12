@@ -12,6 +12,10 @@ For other themes there are two options.
 ## Simple theme setup
 First of all, I strongly advice to create a child theme if you didn't already! [Click here for more information](https://codex.wordpress.org/Child_Themes "Click here for more information").
 
+Also, please check the list of [compatible theme hooks](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks) since it's possible your theme already has compatible hooks to use.
+
+If not, please read further:
+
 Add this code directly after the &lt;body&gt; tag. This is probably located in the header.php or index.php theme file.
 `<?php do_action('website_before'); ?>`
 
