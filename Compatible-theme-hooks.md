@@ -13,6 +13,6 @@ Please let me know if your theme has similar hooks built in by default so I can 
 * `ocean_before_outer_wrap`
 * `ocean_after_outer_wrap`
 
-**Vantage** SiteOrigin
+**Vantage** _(SiteOrigin)_
 * `vantage_before_page_wrapper`
 * `vantage_after_page_wrapper`
