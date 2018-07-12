@@ -9,6 +9,10 @@ Please let me know if your theme has similar hooks built in by default so I can 
 * `fl_body_open`
 * `fl_body_close`
 
+**OceanWP**
+* `ocean_before_outer_wrap`
+* `ocean_after_outer_wrap`
+
 **Vantage** SiteOrigin
 * `vantage_before_page_wrapper`
 * `vantage_after_page_wrapper`
