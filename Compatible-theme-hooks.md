@@ -17,6 +17,7 @@ You can change the default hooks in the plugin main settings page under "Fronten
 
 **Storefront** _(WooCommerce)_
 * `storefront_before_site`
+* `storefront_after_site` (Not yet!!! see: https://github.com/woocommerce/storefront/pull/938)
 
 **Vantage** _(SiteOrigin)_
 * `vantage_before_page_wrapper`
