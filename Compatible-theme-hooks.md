@@ -15,6 +15,9 @@ You can change the default hooks in the plugin main settings page under "Fronten
 * `ocean_before_outer_wrap`
 * `ocean_after_outer_wrap`
 
+**Storefront** _(WooCommerce)_
+* `storefront_before_site`
+
 **Vantage** _(SiteOrigin)_
 * `vantage_before_page_wrapper`
 * `vantage_after_page_wrapper`
