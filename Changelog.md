@@ -1,3 +1,15 @@
+## [0.5.2](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.2)
+
+*	**Feature:** New filter: `ocs_is_sidebar_enabled` to filter whether a sidebar should be rendered or not.
+*	**Enhancement/Refactoring:** Class autoloader.
+
+## [0.5.1](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.1)
+
+*	**Fix:** Bug with creating sidebars on a new installation. [#52](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/52)
+*	**Enhancement/Refactoring:** Control trigger rendering.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/53)
+
 ## [0.5](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5)
 
 *	**Feature:** Make closing the slidebar after clicking a link an option. [#47](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/47) & [#48](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/48)
