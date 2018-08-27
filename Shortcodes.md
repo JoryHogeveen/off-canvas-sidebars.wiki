@@ -6,12 +6,14 @@ This can be a simple shortcode or a nested shortcode.
 
 **Arguments:**
 ```
-id       (Required) The off-canvas sidebar ID.
-text     The text to show. (supports HTML)
-action   The trigger action. (toggle, open or close)   Default: toggle
-element  The HTML element.                             Default: button
-class    Add extra classes? Also accepts a string with classes separated with a space
-attr     List of other attributes to add               Format:  key : value ; key : value
+id             (Required) The off-canvas sidebar ID.
+text           The text to show. (supports HTML)
+action         The trigger action. (toggle, open or close)   Default: `toggle`
+element        The HTML element.                             Default: `button`
+class          Add extra classes? Also accepts a string with classes separated with a space.
+icon           Icon classes.
+icon_location  The icon location (`before` or `after`).      Default: `before`.
+attr           List of other attributes to add.              Format:  key : value ; key : value
 ```
 **_Notes:_**
 - _If you want to use HTML with attributes in `text` a nested shortcode is required!_
