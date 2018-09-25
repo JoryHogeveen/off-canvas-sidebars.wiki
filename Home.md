@@ -7,7 +7,7 @@ Last updated for version 0.5.2
 * [A list of themes with compatible hooks to use](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)
 * [FAQ](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/FAQ)
 
-## Documentation
+## API Documentation
 * [PHP API](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API)
     * [Functions](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API#functions)
     * [Filters](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Actions-&-Filters#filters)
