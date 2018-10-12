@@ -18,7 +18,7 @@ _When you use the theme_
 * `ocean_after_outer_wrap`
 
 ## Storefront _(WooCommerce)_
-**Since 1.8.3**
+**Since 0.5.3**
 * `storefront_before_site`
 * ~~`storefront_after_site`~~ `wp_footer` (https://github.com/woocommerce/storefront/pull/938)
 
