@@ -3,22 +3,24 @@ Please let me know if your theme has similar hooks built in by default so I can 
 
 You can change the default hooks in the plugin main settings page under "Frontend Settings".
 
-**All themes based on the Genesis framework:** _(No changes needed, Genesis is supported by default)_  
+## Genesis framework
+_No changes needed, Genesis is supported by default_  
 * `genesis_before`
 * `genesis_after`
 
-**Beaver Builder** _(When you use it as a theme)_
+## Beaver Builder
+_When you use the theme_
 * `fl_body_open`
 * `fl_body_close`
 
-**OceanWP**
+## OceanWP
 * `ocean_before_outer_wrap`
 * `ocean_after_outer_wrap`
 
-**Storefront** _(WooCommerce)_
+## Storefront _(WooCommerce)_
 * `storefront_before_site`
 * ~~`storefront_after_site`~~ `wp_footer` (https://github.com/woocommerce/storefront/pull/938)
 
-**Vantage** _(SiteOrigin)_
+## Vantage _(SiteOrigin)_
 * `vantage_before_page_wrapper`
 * `vantage_after_page_wrapper`
