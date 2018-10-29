@@ -10,8 +10,8 @@ _No changes needed, Genesis is supported by default_
 
 ## Beaver Builder
 _When you use the theme_
-* `fl_body_open`
-* `fl_body_close`
+* `fl_page_open` (previously: `fl_body_open`)
+* `fl_page_close` (previously: `fl_body_close`)
 
 ## OceanWP
 * `ocean_before_outer_wrap`
