@@ -19,8 +19,8 @@ Change the before and after hooks with filters. This will disable the option on 
 Change the before and after hook priority.
 
 **Default priorities:**  
-`ocs_website_before_hook_priority`: 5  
-`ocs_website_after_hook_priority`: 50 _(in case of `wp_footer`: -50)_  
+* `ocs_website_before_hook_priority`: 5  
+* `ocs_website_after_hook_priority`: 50 _(in case of `wp_footer`: -50)_  
 
 ```
 @since  0.5.3
