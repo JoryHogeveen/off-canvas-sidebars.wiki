@@ -15,6 +15,18 @@ Change the before and after hooks with filters. This will disable the option on 
 
 ***
 
+### `ocs_website_before_hook_priority` & `ocs_website_after_hook_priority`  
+Change the before and after hook priority.
+
+```
+@since  0.5.3
+@param  int $priority  The hook priority
+@return int $priority
+```
+
+***
+
+
 ### `ocs_sidebar_classes`
 Filter the classes for a sidebar
 
