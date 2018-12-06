@@ -7,4 +7,4 @@
 * [Donate - Buy me a coffee!](https://www.keraweb.nl/donate.php?for=off-canvas-sidebars)
 
 ![View Admin As](https://raw.githubusercontent.com/JoryHogeveen/off-canvas-sidebars/master/.github/assets/icon-256x256.png)
-![Member of The Internet Defense League](http://internetdefenseleague.org/images/badges/final/shield_badge.png)
+![Member of The Internet Defense League](https://internetdefenseleague.org/images/badges/final/shield_badge.png)
