@@ -3,6 +3,10 @@ Please let me know if your theme has similar hooks built in by default so I can 
 
 You can change the default hooks in the plugin main settings page under "Frontend Settings".
 
+## GeneratePress
+* `generate_before_header` (`generate_after_header` might also work)
+* `generate_after_footer` (`generate_before_footer` might also work)
+
 ## Genesis framework
 _No changes needed, Genesis is supported by default_  
 * `genesis_before`
