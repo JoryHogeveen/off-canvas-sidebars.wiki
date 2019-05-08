@@ -3,6 +3,11 @@ Please let me know if your theme has similar hooks built in by default so I can 
 
 You can change the default hooks in the plugin main settings page under "Frontend Settings".
 
+## Since WordPress 5.2
+**Please verify if your theme supports these hooks!**
+* `wp_body_open` - look for `wp_body_open()` in your theme header.php (Since WordPress 5.2)
+* `wp_footer` - look for `wp_footer()` in your theme footer.php
+
 ## GeneratePress
 * `generate_before_header` (`generate_after_header` might also work)
 * `generate_after_footer` (`generate_before_footer` might also work)
