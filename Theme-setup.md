@@ -36,7 +36,7 @@ Add this code directly after the `<body>` tag. This is probably located in the h
 
 Add this code directly after the site content, before the wp_footer() function. This is probably located in the footer.php or index.php theme file.
 `<?php do_action('website_after'); ?>`
-*Important: This code needs to be a direct child of the &lt;body&gt; tag!*
+*Important: This code needs to be a direct child of the `<body>` tag!*
 
 The final output of your theme should be similar to this:
 ```PHP
