@@ -16,7 +16,7 @@ For other themes there are three options.
 * **[Custom theme setup:](#custom-theme-setup)** Disable the frontend rendering of HTML by this plugins and make your theme compatible yourself like you want.
 
 ## Basic theme setup
-Since WordPress 5.2 themes are encouraged to add the `wp_body_open` tag right after the <body> tag in their themes.
+Since WordPress 5.2 themes are encouraged to add the `wp_body_open` tag right after the `<body>` tag in their themes.
 That in combination with `wp_footer` creates a uniform location for this plugin to work with.
 Please verify that your theme supports these hooks by looking for the following lines of code:
 * `wp_body_open`
