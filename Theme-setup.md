@@ -10,9 +10,21 @@ You can change the default hooks in the plugin main settings page under "Fronten
 
 ***
 
-For other themes there are two options.
+For other themes there are three options.
+* **[Basic theme setup:](#basic-theme-setup)** Available since WordPress 5.2!
 * **[Simple theme setup:](#simple-theme-setup)** Just add two lines of code and use the frontend functionalities from this plugin
 * **[Custom theme setup:](#custom-theme-setup)** Disable the frontend rendering of HTML by this plugins and make your theme compatible yourself like you want.
+
+## Basic theme setup
+Since WordPress 5.2 themes are encouraged to add the `wp_body_open` tag right after the <body> tag in their themes.
+That in combination with `wp_footer` creates a uniform location for this plugin to work with.
+Please verify that your theme supports these hooks by looking for the following lines of code:
+* `wp_body_open`
+  - look for `wp_body_open()` in your theme header.php (Since WordPress 5.2).
+  - This plugin hooks at priority 5.
+* `wp_footer`
+  - look for `wp_footer()` in your theme footer.php
+  - This plugin hooks at priority -50 (only for `wp_footer`).
 
 ## Simple theme setup
 First of all, I strongly advice to create a child theme if you didn't already! [Click here for more information](https://codex.wordpress.org/Child_Themes "Click here for more information").
