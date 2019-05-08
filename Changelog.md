@@ -1,3 +1,13 @@
+## [0.5.4](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.4)
+
+*	**Compatibility:** Support `wp_body_open` as `website_before` hook introduced in WordPress 5.2. [#70](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/70)
+*	**Enhancement:** Allow Genesis Framework hooks to be overwritten in respect for `wp_body_open`.
+*	**Enhancement:** Use CSS `vh` unit for canvas container min-height instead of JavaScript.
+*	**Enhancement:** Better use of WP core UI elements.
+*	**Enhancement:** Code quality improvements.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/71)
+
 ## [0.5.3](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.3)
 
 *	**Enhancement:** Don't render triggers of disabled sidebars if auto-hide is enabled. [#56](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/56)
