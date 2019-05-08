@@ -26,10 +26,12 @@ Please verify that your theme supports these hooks by looking for the following 
   - look for `wp_footer()` in your theme footer.php
   - This plugin hooks at priority -50 (only for `wp_footer`).
 
+More info: [#70](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/70)
+
 ## Simple theme setup
 First of all, I strongly advice to create a child theme if you didn't already! [Click here for more information](https://codex.wordpress.org/Child_Themes "Click here for more information").
 
-Add this code directly after the &lt;body&gt; tag. This is probably located in the header.php or index.php theme file.
+Add this code directly after the `<body>` tag. This is probably located in the header.php or index.php theme file.
 `<?php do_action('website_before'); ?>`
 
 Add this code directly after the site content, before the wp_footer() function. This is probably located in the footer.php or index.php theme file.
