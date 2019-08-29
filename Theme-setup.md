@@ -26,7 +26,7 @@ Please verify that your theme supports these hooks by looking for the following 
   - look for `wp_footer()` in your theme footer.php
   - This plugin hooks at priority -50 (only for `wp_footer`).
 
-_**Important:** It could be that your theme calls `wp_body_open()` `wp_footer()` within your theme site wrapper. If this is the case then this will not work! See the "Simple theme setup" instructions below for a correct structure of your page._
+_**Important:** It could be that your theme calls `wp_body_open()` or `wp_footer()` within your theme site wrapper. If this is the case then this will not work! See the "Simple theme setup" instructions below for a correct structure of your page._
 
 More info: [#70](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/70)
 
