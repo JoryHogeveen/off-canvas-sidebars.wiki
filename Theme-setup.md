@@ -1,6 +1,7 @@
 ## Default theme setup
 
-You can change the default hooks in the plugin main settings page under "Frontend Settings".
+**This guide is about the theme hooks you'll be using to enable this plugin to work properly.**  
+**You can find these hooks in the plugin main settings page under "Frontend Settings".**
 
 Themes based on the Genesis Framework are supported by default! No changes needed.  
 *Please note that it is possible that there are some Genesis themes that can not be supported due to their structure.*
