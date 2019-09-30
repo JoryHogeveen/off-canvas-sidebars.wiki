@@ -9,6 +9,7 @@ You can change the default hooks in the plugin main settings page under "Fronten
 * `wp_footer` - look for `wp_footer()` in your theme footer.php
 
 ## GeneratePress
+_(older versions, pre WP 5.2)_
 * `generate_before_header` (`generate_after_header` might also work)
 * `generate_after_footer` (`generate_before_footer` might also work)
 
