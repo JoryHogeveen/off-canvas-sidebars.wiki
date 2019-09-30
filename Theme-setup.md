@@ -1,12 +1,12 @@
 ## Default theme setup
 
-**Themes based on the Genesis Framework are supported by default! No changes needed.**
+You can change the default hooks in the plugin main settings page under "Frontend Settings".
 
+Themes based on the Genesis Framework are supported by default! No changes needed.  
 *Please note that it is possible that there are some Genesis themes that can not be supported due to their structure.*
 
 There are more themes with similar implementations like Genesis to insert code before and after the website HTML through actions hooks.  
 [**See a full list here with currently known compatible theme hooks**](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)  
-You can change the default hooks in the plugin main settings page under "Frontend Settings".
 
 ***
 
