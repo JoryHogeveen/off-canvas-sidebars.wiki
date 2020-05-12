@@ -1,3 +1,14 @@
+## [0.5.5](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.5)
+
+*	**Compatibility**: Changed the CSS to be compatible with `position: sticky;` elements. [#83](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/83)
+*	**Compatibility**: Fix default before and after widget args. Widget element changed to `<div>` instead of `<li>`. [#88](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/88)
+*	**Enhancement**: Late init option. [#81](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/81)
+*	**Enhancement**: Allow minimum value of 0 for numeric settings.
+*	**Fix**: Gutenberg notice that OCS couldn't be initialized.
+*	**UI**: Rename control elements to triggers (uniform names).
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/84)
+
 ## [0.5.4](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.4)
 
 *	**Compatibility:** Support `wp_body_open` as `website_before` hook introduced in WordPress 5.2. [#70](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/70)
