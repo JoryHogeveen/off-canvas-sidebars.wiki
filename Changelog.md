@@ -1,3 +1,16 @@
+## [0.5.6](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.6)
+
+*	**Feature:** Overwrite hook priority within the plugin settings.
+*	**Feature:** Basic theme hook setup validator. [#95](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/95)
+*	**Enhancement:** Reorder settings page fields.
+*	**Enhancement:** Improve Slidebars init and allow reinit.
+*	**Enhancement:** Added `ocs_default_settings` and `ocs_default_sidebar_settings` filters.
+*	**Fix:** Make sure sidebars correctly overwrite global settings. [#91](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/91)
+*	**Fix:** Escape all translated strings for HTML.
+*	**Fix:** Add `rel="noopener noreferrer"` to all links that open in a new tab.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/92)
+
 ## [0.5.5](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.5)
 
 *	**Compatibility**: Changed the CSS to be compatible with `position: sticky;` elements. [#83](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/83)
