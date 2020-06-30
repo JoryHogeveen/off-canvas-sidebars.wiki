@@ -88,6 +88,28 @@ Filter whether an off-canvas sidebar should be rendered.
 @return  bool
 ```
 
+***
+
+### `ocs_default_settings`
+Change the default settings.
+
+```
+@since   0.5.6
+@param   array  $settings  The default settings.
+@return  array
+```
+
+***
+
+### `ocs_default_sidebar_settings`
+Change the default sidebar settings.
+
+```
+@since   0.5.6
+@param   array  $settings  The default sidebar settings.
+@return  array
+```
+
 ## Actions
 
 ### `ocs_container_before`  
