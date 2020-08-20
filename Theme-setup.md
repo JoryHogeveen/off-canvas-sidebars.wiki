@@ -1,5 +1,6 @@
 **This guide is about the theme hooks you'll be using to enable this plugin to work properly.**  
-**You can find these hooks in the plugin main settings page under "Frontend Settings".**
+**You can find these hooks in the plugin main settings page under "Frontend Settings".**  
+**It's required to update these hooks according to one of the below setups in order to complete the installation.**
 
 ## Default theme setup
 
