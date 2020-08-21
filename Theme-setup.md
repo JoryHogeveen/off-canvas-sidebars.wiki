@@ -38,10 +38,12 @@ More info: [#70](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/70)
 ## Simple theme setup
 First of all, I strongly advice to create a child theme if you didn't already! [Click here for more information](https://codex.wordpress.org/Child_Themes "Click here for more information").
 
-Add this code directly after the `<body>` tag. This is probably located in the header.php or index.php theme file.
+Set the correct hooks in the plugins settings, `website_before` and `website_after`.
+
+Add the following code directly after the `<body>` tag. This is probably located in the header.php or index.php theme file.  
 `<?php do_action('website_before'); ?>`
 
-Add this code directly after the site content, before the wp_footer() function. This is probably located in the footer.php or index.php theme file.
+Next, add the following code directly after the site content, before the wp_footer() function. This is probably located in the footer.php or index.php theme file.  
 `<?php do_action('website_after'); ?>`  
 _**Important:** This code needs to be a direct child of the `<body>` tag!_
 
