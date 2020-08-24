@@ -21,10 +21,6 @@ For other themes there are three options.
 Since WordPress 5.2 themes are encouraged to add the `wp_body_open` tag right after the `<body>` tag in their themes.
 That in combination with `wp_footer` creates a uniform location for this plugin to work with.
 
-If your theme supports these hooks when please update the plugin settings `website_before` and `website_after` with these hooks. **This is not a default setting!**
-
-_**Important:** It could be that your theme calls `wp_body_open()` or `wp_footer()` but not as a direct child of the `<body>`. If this is the case then this will not work! See the "Simple theme setup" instructions below for a correct structure of your page._
-
 Please verify that your theme supports these hooks at the correct location by looking for the following lines of code:
 * `wp_body_open`
   - look for `wp_body_open()` in your theme header.php (Since WordPress 5.2).
@@ -32,6 +28,10 @@ Please verify that your theme supports these hooks at the correct location by lo
 * `wp_footer`
   - look for `wp_footer()` in your theme footer.php
   - This plugin hooks at priority -50 (only for `wp_footer`).
+
+If your theme supports these hooks when please update the plugin settings `website_before` and `website_after` with these hooks. **This is not a default setting!**
+
+_**Important:** It could be that your theme calls `wp_body_open()` or `wp_footer()` but not as a direct child of the `<body>`. If this is the case then this will not work! See the "Simple theme setup" instructions below for a correct structure of your page._
 
 More info: [#70](https://github.com/JoryHogeveen/off-canvas-sidebars/issues/70)
 
