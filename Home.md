@@ -4,7 +4,8 @@ Last updated for version 0.5.6
 
 ## Getting started
 * [Installation: Theme setup options](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Theme-setup)
-* [A list of themes with compatible hooks to use](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)
+  * [A list of themes with compatible hooks to use](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)
+  * [Fixed Elements (like sticky menu's)](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/fixed-elements)
 * [FAQ](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/FAQ)
 * [Shortcodes](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Shortcodes)
 
