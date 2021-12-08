@@ -110,6 +110,18 @@ Change the default sidebar settings.
 @return  array
 ```
 
+***
+
+### `ocs_inline_styles`
+Modify the inline styles.
+
+```
+@since   0.5.8
+@param   string  $css     The rendered inline styles.
+@param   string  $prefix  The CSS prefix.
+@return  string
+```
+
 ## Actions
 
 ### `ocs_container_before`  
