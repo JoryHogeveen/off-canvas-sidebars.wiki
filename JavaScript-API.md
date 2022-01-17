@@ -36,6 +36,9 @@ This will use the attributes as settings instead of this objects settings
 **`legacy_css`** (boolean)  
 Is OCS in legacy CSS (CSS2) mode?
 
+**`events`** (internal object, do not overwrite)  
+Event handler. (since 0.5.7)
+
 **`_toolbar`** (boolean)  
 Is the WP Admin Bar shown?
 
@@ -80,3 +83,18 @@ Triggers after Slidebars is initialized
 
 **`$(window).trigger( 'ocs_after', this );`**  
 Triggers after full initialization
+
+### Events
+
+Since 0.5.7
+
+There are now four types of events for off-canvas sidebars: `opening`, `opened`, `closing` and `closed`.
+To add hooks on these evens you can do the following:
+
+```js
+var opening_event = function( event, sidebar_id, sidebar ) {
+    // Code for `opening` event.
+};
+
+ocsOffCanvasSidebars.events.add_action( 'opening', 'action_identifier', opening_event, 10 ); // 10 = priority
+```
