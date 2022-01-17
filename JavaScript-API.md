@@ -84,6 +84,12 @@ There are several triggers available at different staged in initialization.
 All of these are triggered from the `window` element and the first param that is passed is the main plugin JS object.
 Example:
 ```js
+// Oldschool
+window.addEventListener( 'ocs_initialized', function( ocs ) {
+    // Your code.
+} );
+
+// jQuery
 $(window).on( 'ocs_initialized', function( ocs ) {
     // Your code.
 } );
