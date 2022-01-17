@@ -1,7 +1,6 @@
 * [Properties](#properties)
 * [Methods](#methods)
-* [Hooks](#hooks)
-* [Events](#events)
+* [Hooks & Events](#hooks)
 
 ## Global Object `ocsOffCanvasSidebars`
 
@@ -71,31 +70,48 @@ Validate the disable_over setting ( using `_getSetting()` )
 
 ### Hooks
 
+#### Event Triggers
+
 Since: 0.4
 
-**`$(window).trigger( 'ocs_before', this );`**  
-Triggers before Slidebars is loaded
+There are several triggers available at different staged in initialization.
 
-**`$(window).trigger( 'ocs_loaded', this );`**  
-Triggers after Slidebars is loaded
+- **`ocs_before`** Triggers before Slidebars is loaded
+- **`ocs_loaded`** Triggers after Slidebars is loaded
+- **`ocs_initialized`**: Triggers after Slidebars is initialized
+- **`ocs_after`**: Triggers after full initialization
 
-**`$(window).trigger( 'ocs_initialized', this );`**  
-Triggers after Slidebars is initialized
+All of these are triggered from the `window` element and the first param that is passed is the main plugin JS object.
+Example:
+```js
+$(window).on( 'ocs_initialized', function( ocs ) {
+    // Your code.
+} );
+```
 
-**`$(window).trigger( 'ocs_after', this );`**  
-Triggers after full initialization
-
-### Events
+#### Event Actions
 
 Since 0.5.7
 
-There are now four types of events for off-canvas sidebars: `opening`, `opened`, `closing` and `closed`.
-To add hooks on these evens you can do the following:
+There are four types of events for off-canvas sidebars:
 
+- **`opening`**: Fires at the start of the opening animation.
+- **`opened`**: Fires at the end of the opening animation.
+- **`closing`**: Fires at the start of the closing animation.
+- **`closed`**: Fires at the end of the closing animation.
+
+To add hooks on these evens you can use the `events` property methods:
+
+- **`add_action`**: Add an action callback.
+- **`remove_action`**: Remove an existing action callback
+- **`do_action`**: Run callbacks (internal use only).
+
+Example:
 ```js
 var opening_event = function( event, sidebar_id, sidebar ) {
     // Code for `opening` event.
 };
 
+// Add your action callback.
 ocsOffCanvasSidebars.events.add_action( 'opening', 'action_identifier', opening_event, 10 ); // 10 = priority
 ```
