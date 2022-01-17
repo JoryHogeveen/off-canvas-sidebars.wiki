@@ -54,17 +54,23 @@ Is debug mode enabled? (`WP_DEBUG`)
 
 ### Methods:
 
-**`setupTriggers`** (overwritable)  
-Setup all default triggers (default functionality from the plugin)
+**`initTriggers`** (overwritable, prev: `setupTriggers`)  
+Setup all default triggers.
+
+**`initEvents`** (overwritable)  
+Setup default events handlers.
+
+**`initCompatibility`** (overwritable)  
+Setup compatibility code.
 
 **`setSidebarDefaultSettings`** (overwritable)
-Set the default settings for sidebars (by default only if they are not found)
+Set the default settings for sidebars (by default only if they are not found).
 
 **`_getSetting`** (internal function, do not overwrite)  
-Get the global setting or the sidebar setting (if set to overwrite)
+Get the global setting or the sidebar setting (if set to overwrite).
 
 **`_checkDisableOver`** (internal function, do not overwrite)  
-Validate the disable_over setting ( using `_getSetting()` )
+Validate the disable_over setting ( using `_getSetting()` ).
 
 ***
 
