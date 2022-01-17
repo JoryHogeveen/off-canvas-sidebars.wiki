@@ -1,6 +1,7 @@
 * [Properties](#properties)
 * [Methods](#methods)
 * [Hooks](#hooks)
+* [Events](#events)
 
 ## Global Object `ocsOffCanvasSidebars`
 
