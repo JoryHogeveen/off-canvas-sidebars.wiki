@@ -10,6 +10,11 @@ Themes based on the Genesis Framework are supported by default! No changes neede
 There are more themes with similar implementations like Genesis to insert code before and after the website HTML through actions hooks.  
 [**See a full list here with currently known compatible theme hooks**](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)  
 
+## After installaton
+
+- [Make sure you add your sidebar triggers to show them!](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Triggers)
+- [Are you using fixed elements?](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/fixed-elements)
+
 ***
 
 For other themes there are three options.
