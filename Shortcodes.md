@@ -37,10 +37,10 @@ attr           List of other attributes to add.              Format:  key : valu
 
 **Example 4**: Nested shortcode around an image:
 ```
-[ocs_trigger id="left" action="toggle" element="span"]<img src="http://yourdomain/etc" />[/ocs_trigger]
+[ocs_trigger id="left" action="toggle" element="span"]<img src="http://yourdomain/location/to/your/image.jpg" />[/ocs_trigger]
 ```
 
 **Example 5**: Simple shortcode with image output:
 ```
-[ocs_trigger id="left" element="img" attr="src:http://yourdomain/etc"]
+[ocs_trigger id="left" element="img" attr="src:http://yourdomain/location/to/your/image.jpg"]
 ```
