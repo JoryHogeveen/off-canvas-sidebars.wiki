@@ -7,8 +7,8 @@ Last updated for version 0.5.6
   * [A list of themes with compatible hooks to use](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Compatible-theme-hooks)
   * [Fixed Elements (like sticky menu's)](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/fixed-elements)
 * [Triggers](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/triggers)
-* [FAQ](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/FAQ)
 * [Shortcodes](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Shortcodes)
+* [FAQ](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/FAQ)
 
 ## API Documentation
 * [PHP API](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API)
