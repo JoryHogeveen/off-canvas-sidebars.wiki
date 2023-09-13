@@ -17,7 +17,7 @@ There are more themes with similar implementations like Genesis to insert code b
 
 ***
 
-## Alternative installation options
+# Alternative installation options
 
 For other themes there are three options.
 * **[Basic theme setup:](#basic-theme-setup)** Available since WordPress 5.2!
