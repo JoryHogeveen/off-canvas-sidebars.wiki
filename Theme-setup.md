@@ -12,7 +12,7 @@ There are more themes with similar implementations like Genesis to insert code b
 
 ## After installaton
 
-- [Make sure you add your sidebar triggers to show them!](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Triggers)
+- [Make sure you add your sidebar triggers to show them!](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/triggers)
 - [Are you using fixed elements?](https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/fixed-elements)
 
 ***
