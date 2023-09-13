@@ -1,6 +1,6 @@
 There are several ways you can add triggers to your website:
 
-- **Widget:** Drag the Off-Canvas Sidebar widget to the location of your choice.
+- **Widget:** Drag the Off-Canvas Sidebar widget to the sidebar location of your choice.
 - **Menu:** Add the Off-Canvas menu item to your menu (you might need to enable it in your screen settings).
 - **Shortcode:** https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/Shortcodes#ocs_trigger--ocs_triggercontentocs_trigger
 - **PHP:** https://github.com/JoryHogeveen/off-canvas-sidebars/wiki/PHP-API#the_ocs_control_trigger
