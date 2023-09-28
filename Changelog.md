@@ -1,3 +1,10 @@
+## [0.5.8.1](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.8.1)
+
+*	**Fix:** Incomplete merge of JS code.
+*	**Enhancement:** Link close option is now opt-in.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/117)
+
 ## [0.5.8](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.8)
 
 *	**New:** Filter `ocs_enable_frontend`, modify enable frontend setting.
