@@ -1,3 +1,9 @@
+## [0.5.8.3](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.8.3)
+
+*	**Hotfix:** Security fix (registered users with edit capabilities only).
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/121)
+
 ## [0.5.8.2](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.8.2)
 
 *	**Hotfix:** Security fix (contributor+ users only).
