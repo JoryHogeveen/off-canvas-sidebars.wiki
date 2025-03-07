@@ -1,4 +1,4 @@
-## 0.5.8.3 >> [0.5.8.4](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.8.4)
+## ~0.5.8.3~ > [0.5.8.4](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.8.4)
 
 *	**Hotfix:** Security fix (registered users with edit capabilities only).
 
