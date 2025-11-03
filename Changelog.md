@@ -1,3 +1,11 @@
+## [0.5.9](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.9)
+
+*	**Enhancement:** Refactor settings import to use textarea input.
+*	**Fix:** Only trigger import/export tab handlers on init.
+*	**Security:** Proper import nonce validation.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/off-canvas-sidebars/pull/123)
+
 ## [0.5.8.5](https://github.com/JoryHogeveen/off-canvas-sidebars/releases/tag/0.5.8.5)
 
 *	**Hotfix:** Security fix (administrators only).
