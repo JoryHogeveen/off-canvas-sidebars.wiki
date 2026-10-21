@@ -124,6 +124,17 @@ Modify the inline styles.
 
 ***
 
+### `ocs_trigger_supported_elements`
+Filter the supported elements for the trigger.
+
+```
+@since   0.5.9.1
+@param   array  $supported_elements  The array of supported elements.
+@return  array  The filtered array of supported elements.
+```
+
+***
+
 ### `ocs_allowed_attr_names`
 Define a custom list of attributes that are allowed.
 
