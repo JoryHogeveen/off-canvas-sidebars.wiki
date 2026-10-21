@@ -122,6 +122,44 @@ Modify the inline styles.
 @return  string
 ```
 
+***
+
+### `ocs_allowed_attr_names`
+Define a custom list of attributes that are allowed.
+
+```
+@since   0.5.9.1
+@param   ?array
+@return  ?array
+```
+
+***
+
+### `ocs_safe_attr_names`
+Filter the attributes that are exempt from URL protocol validation.
+Values of these attributes are never treated as URLs.
+The `data-*` and `aria-*` prefixes are always exempt.
+
+```
+@since   0.5.9.1
+@param   array
+@return  array
+```
+
+***
+
+### `ocs_allowed_url_protocols`
+Filter the protocols allowed in attribute values.
+Defaults to WordPress' allowed protocols (http, https, mailto, etc.).
+
+```
+@since   0.5.9.1
+@param  array   $allowed_protocols  Allowed URL schemes (lowercase).
+@param  string  $name               The attribute name.
+@param  mixed   $value              The attribute value.
+@return array
+```
+
 ## Actions
 
 ### `ocs_container_before`  
